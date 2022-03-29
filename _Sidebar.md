@@ -1,9 +1,9 @@
 # [MiniRT](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki)
 
 ### 🔥  Mandatory
-- Parser
-- Positionable Camera
-- Plane
+- [Parser](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Parser)
+- [Positionable Camera](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Positionable_camera)
+- [Plane](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Plane)
 - [Cylinder](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Cylinder)
 
 ### 🚀  Bonus
