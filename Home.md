@@ -12,5 +12,6 @@
 
 ---
 ### Reference
-- [mini_raytracing_in_c](https://github.com/GaepoMorningEagles/mini_raytracing_in_c)
-- [Ray Tracing in One Weekend](https://raytracing.github.io/books/RayTracingInOneWeekend.html)
+🔗 [mini_raytracing_in_c](https://github.com/GaepoMorningEagles/mini_raytracing_in_c)
+
+🔗 [Ray Tracing in One Weekend](https://raytracing.github.io/books/RayTracingInOneWeekend.html)
