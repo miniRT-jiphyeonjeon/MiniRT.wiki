@@ -7,6 +7,14 @@
 - [Cylinder](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Cylinder)
 
 ### 🚀  Bonus
+- [Cone](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Cone)
+- Texture coordinate
+    - [Sphere](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Sphere_uv)
+    - [Plane](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Plane_uv)
+    - [Cylinder & Cone](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Cylinder_uv)
+- Texture Mapping
+    - [Checkerboard](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Checkerboard)
+    - [Image mapping]()
 
 ### ⚖️  Convention
 - [코드 작성 규칙](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Coding_convention)
