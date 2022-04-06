@@ -16,5 +16,6 @@ normal vector를 기준으로 u, v vector를 생성하고, 이 좌표계의 원�
 
 여기서 p'은 p - c를 의미한다. (원점이 c라고 했으니까!)
 
-<br><br>
+<br>
+
 ⍺는 [cylinder를 그리기 위한 공식](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Cylinder)에서 이미 계산했었으므로, 그때의 식을 그대로 이용해주면 간단하게 구할 수 있다.
