@@ -30,6 +30,8 @@
 <br><br>
 직교좌표계와 구면좌표계의 변환식(2)~(4)을 이용해서 φ와 𝞱를 x, y, z로 나타내보자.
 
+이 때, unit vector를 이용할 예정이라 반지름 r = 1이라서 생략했다.
+
 <img width="709" alt="Screen Shot 2022-04-06 at 5 21 07 PM" src="https://user-images.githubusercontent.com/76509884/161930292-be72b1e8-1921-4ed5-a2e5-8d93eff0a680.png">
 
 <br><br>
