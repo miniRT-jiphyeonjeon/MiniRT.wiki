@@ -7,6 +7,7 @@
 - [Cylinder](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Cylinder)
 
 ### 🚀  Bonus
+- [structure](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/structure)
 - [Cone](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Cone)
 - Texture coordinate
     - [Sphere](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Sphere_uv)
