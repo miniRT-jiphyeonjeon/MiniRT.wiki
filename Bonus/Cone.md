@@ -2,6 +2,7 @@
 
 <br><br>
 공식을 구하기 위한 시작은 원기둥과 동일하다. 높이에 해당하는 ⍺도 동일하다.
+(주의: ⍺에 대한 방향을 반대로 적용하면 식이 좀 더 간단해지는 것 같다.)
 
 <img width="709" alt="Screen Shot 2022-04-13 at 5 23 48 PM" src="https://user-images.githubusercontent.com/76509884/163133512-05c8d4cb-047f-413b-b3ed-b0205209d64a.png">
 
