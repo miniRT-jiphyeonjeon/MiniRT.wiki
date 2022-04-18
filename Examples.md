@@ -88,3 +88,38 @@ sp 0,0.8,0 2.2 bm ./input_bonus/icecream.xpm ./input_bonus/icecream_normal.xpm 1
 co 0,0.6,0 0,-1,0 2 3 bm ./input_bonus/waffle.xpm ./input_bonus/waffle_normal.xpm 1 0 0
 co 0,-0.4,0 0,-1,0 1.33 2.1 ck 3,95,176 222,91,167 8 1 1 0.5 30
 ```
+
+### 8
+```
+A 0.2 255,255,255
+C 0,6,16 0,-0.4,-1 100
+L 0,4,6 0.8 255,255,255
+sp 0,0,0 50 bm ./input_bonus/milkyway.xpm 1 0.5 2
+sp 0,0,0 5 bm ./input_bonus/solar_system/sun.xpm 1 0.5 2
+
+cy 0,0,0 0,-1,0 16 0.02 rgb 232,232,232 0 0 0
+sp -4,0,6.93 1 bm ./input_bonus/solar_system/mercury.xpm 1 0.5 2
+
+cy 0,0,0 0,-1,0 18 0.02 rgb 232,232,232 0 0 0
+sp 6,0,6.71 1 bm ./input_bonus/solar_system/venus.xpm 1 0.5 2
+
+cy 0,0,0 0,-1,0 20 0.02 rgb 232,232,232 0 0 0
+sp 0,0,10 1 bm ./input_bonus/earthmap.xpm 1 0.5 2
+sp -0.4,0.5,10.3 0.3 bm ./input_bonus/solar_system/moon.xpm 1 0.5 2
+
+cy 0,0,0 0,-1,0 22 0.02 rgb 232,232,232 0 0 0
+sp -3,0,10.583 1 bm ./input_bonus/solar_system/mars.xpm 1 0.5 2
+
+cy 0,0,0 0,-1,0 24 0.02 rgb 232,232,232 0 0 0
+sp 12,0,0 2.5 bm ./input_bonus/solar_system/jupiter.xpm 1 0.5 2
+
+cy 0,0,0 0,-1,0 26 0.02 rgb 232,232,232 0 0 0
+sp -4,0,-12.37 2.4 bm ./input_bonus/solar_system/saturn.xpm 1 0.5 2
+co -4,0,-12.37 0,1,0 4 0.2 bm ./input_bonus/solar_system/saturn_ring.xpm 1 0.5 2
+
+cy 0,0,0 0,-1,0 28 0.02 rgb 232,232,232 0 0 0
+sp -14,0,0 2 bm ./input_bonus/solar_system/uranus.xpm 1 0.5 2
+
+cy 0,0,0 0,-1,0 30 0.02 rgb 232,232,232 0 0 0
+sp 8,0,-12.69 2.2 bm ./input_bonus/solar_system/neptune.xpm 1 0.5 2
+```
