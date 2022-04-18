@@ -21,11 +21,6 @@
     - [Checkerboard](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Checkerboard)
     - [Image mapping & Bump map](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Image_mapping)
 
-### ⚖️  Convention
-- [코드 작성 규칙](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Coding_convention)
-- [Commit && Pull Request 규칙](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Commit_PR_convention)
-
----
 ### 🗃  Reference
 🔗 [mini_raytracing_in_c](https://github.com/GaepoMorningEagles/mini_raytracing_in_c)
 
@@ -34,3 +29,8 @@
 🔗 [Texture mapping](http://raytracerchallenge.com/bonus/texture-mapping.html)
 
 🔗 [Normal mapping](http://www.opengl-tutorial.org/intermediate-tutorials/tutorial-13-normal-mapping/)
+
+---
+### ⚖️  Convention
+- [코드 작성 규칙](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Coding_convention)
+- [Commit && Pull Request 규칙](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Commit_PR_convention)
