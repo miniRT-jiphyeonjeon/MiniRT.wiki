@@ -9,6 +9,7 @@
 
 ### 🚀  Bonus
 - [Structure](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/structure_bonus)
+- [Parser](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Parser-bonus)
 - [Cone](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Cone)
 - Texture coordinate
     - [Sphere](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Sphere_uv)
