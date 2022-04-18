@@ -1,6 +1,8 @@
 # [MiniRT](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki)
 
-### 🎨 [Examples](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Examples)
+### 🎨 Examples
+- [Parser]()
+- [Objects](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Example)
 
 ### 🔥  Mandatory
 - [Structure](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/structrue)
