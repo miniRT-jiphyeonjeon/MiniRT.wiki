@@ -27,10 +27,16 @@ pl [none],[none],[none]		[-1~1],[-1~1],[-1~1]					[rgb,ck,bm]	[texture info]		[0
 
 추가된 부분의 문법
 ```shell
-#	[texture info]
-rgb	[color1]
-ck	[color1] [color2] [width] [height]
-bm	[texture file] [bumpmap file]
+# [texture info]
+# rgb	[color1]
+	[0-255],[0-255],[0-255]
+
+# ck	[color1]		[color2]		[width]	[height]
+	[0-255],[0-255],[0-255]	[0-255],[0-255],[0-255]	[0-]	[0-]
+
+# bm	[texture file]	[bumpmap file]
+	[texture file]	[bumpmap file]
+
 
 # [object spec]
 [kd]	[ks]	[ksn]
