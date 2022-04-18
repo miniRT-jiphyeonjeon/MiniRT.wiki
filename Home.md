@@ -1,6 +1,6 @@
 # MiniRT [![hyojekim's 42 miniRT Score](https://badge42.vercel.app/api/v2/cl1n1ybsw001109l6fk2fvdwp/project/2525342)](https://github.com/JaeSeoKim/badge42)
 
-### [Examples](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Examples)
+### 🎨 [Examples](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Examples)
 
 ### 🔥  Mandatory
 - [Parser](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Parser)
