@@ -1,38 +1,38 @@
 **rt파일에 대한 파싱 순서 수정.**
 
 **Mandatory** 기준 파싱
-```
-[x,y,z point] [braghness ratio] [normalized vector] [diameter] [height] [FOV] [RGB]
-
-A	[bright ratio]								[RGB]
-C	[x,y,z point]	[normalized vector]	[FOV]
-L	[x,y,z point]	[braghness ratio]					[RGB]
-sp	[x,y,z point]				[diameter]			[RGB]
-pl	[x,y,z point]	[normalized vector]					[RGB]
-cy	[x,y,z point]	[normalized vector]	[diameter]	[height]	[RGB]
-co	[x,y,z point]	[normalized vector]	[diameter]	[height]	[RGB]
+```shell
+#  [x,y,z point]		[normalized vector]	[ratio]	[d]	[h]	[FOV]	[RGB]
+A							[0-1]				[0-255],[0-255],[0-255]	(o)
+C  [none],[none],[none]		[-1~1],[-1~1],[-1~1]				[0-180)				(o)
+L  [none],[none],[none]					[0-1]				[0-255],[0-255],[0-255]	(o)
+sp [none],[none],[none]						[none]			[0-255],[0-255],[0-255]	(o)
+cy [none],[none],[none]		[-1~1],[-1~1],[-1~1]		[none]	[none]		[0-255],[0-255],[0-255]	(o)
+pl [none],[none],[none]		[-1~1],[-1~1],[-1~1]					[0-255],[0-255],[0-255]	(o)
+# 이외는 x
 ```
 
 **Bonus** 기준 파싱
-```
-[x,y,z point] [braghness ratio] [normalized vector] [diameter] [height] [FOV] [texture info] [object spec]
 
-A	[bright ratio]	[RGB]
-C	[x,y,z point]	[normalized vector]	[FOV]
-L	[x,y,z point]	[braghness ratio]	[RGB]
-sp	[x,y,z point]	[diameter]		[texture info]	[object spec]
-pl	[x,y,z point]	[normalized vector]	[texture info]	[object spec]
-cy	[x,y,z point]	[normalized vector]	[diameter]	[height]	[texture info]	[object spec]
-co	[x,y,z point]	[normalized vector]	[diameter]	[height]	[texture info]	[object spec]
+```shell
+#  [x,y,z point]		[normalized vector]	[ratio]	[d]	[h]	[FOV]	[texture type]	[texture info]		[kd] 	[ks]	[ksn]
+A							[0-1]						[0-255],[0-255],[0-255]				(o)
+C  [none],[none],[none]		[-1~1],[-1~1],[-1~1]				[0-180)									(o)
+L  [none],[none],[none]					[0-1]						[0-255],[0-255],[0-255]				(o)
+sp [none],[none],[none]						[none]			[rgb,ck,bm]	[texture info]		[0-1]	[0-1]	[none]	(o)
+cy [none],[none],[none]		[-1~1],[-1~1],[-1~1]		[none]	[none]		[rgb,ck,bm]	[texture info]		[0-1]	[0-1]	[none]	(o)
+pl [none],[none],[none]		[-1~1],[-1~1],[-1~1]					[rgb,ck,bm]	[texture info]		[0-1]	[0-1]	[none]	(o)
+# 이외는 x
 ```
 
 추가된 부분의 문법
-```
-[texture info]
-rgb [color1]
-ck [color1] [color2] [width] [height]
-bm [texture file] [bumpmap file]
+```shell
+#	[texture info]
+rgb	[color1]
+ck	[color1] [color2] [width] [height]
+bm	[texture file] [bumpmap file]
 
-[object spec]
-[kd] [ks] [ksn]
+# [object spec]
+[kd]	[ks]	[ksn]
+[0-1]	[0-1]	[none]
 ```
