@@ -4,11 +4,11 @@
 ```
 [x,y,z point] [braghness ratio] [normalized vector] [diameter] [height] [FOV] [RGB]
 
-A	[bright ratio]	[RGB]
+A	[bright ratio]								[RGB]
 C	[x,y,z point]	[normalized vector]	[FOV]
-L	[x,y,z point]	[braghness ratio]	[RGB]
-sp	[x,y,z point]	[diameter]		[RGB]
-pl	[x,y,z point]	[normalized vector]	[RGB]
+L	[x,y,z point]	[braghness ratio]					[RGB]
+sp	[x,y,z point]				[diameter]			[RGB]
+pl	[x,y,z point]	[normalized vector]					[RGB]
 cy	[x,y,z point]	[normalized vector]	[diameter]	[height]	[RGB]
 co	[x,y,z point]	[normalized vector]	[diameter]	[height]	[RGB]
 ```
