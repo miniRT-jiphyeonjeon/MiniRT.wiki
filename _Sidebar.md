@@ -1,7 +1,7 @@
 # [MiniRT](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki)
 
 ### 🎨 Examples
-- [Parser](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Example-parser)
+- [Parser](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Example-parse-&&-parse_bonus)
 - [Objects](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Example-objects)
 
 ### 🔥  Mandatory
