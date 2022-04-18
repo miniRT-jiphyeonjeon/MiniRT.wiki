@@ -36,7 +36,3 @@ checkerboard를 구현할 때 .rt 파일에서 받을 수 있는 인자로 총 4
 반면 평면의 경우는 무한하게 펼쳐지기 때문에 한 장으로 표현할 수 없고, 한 장이 타일조각과 같은 역할을 하게되어 평면을 채우게 될 것이다.
 
 <img width="709" alt="Screen Shot 2022-04-18 at 4 34 26 PM" src="https://user-images.githubusercontent.com/76509884/163773534-22112580-560f-4721-a466-e9411c11fa48.png">
-
-
-
-[참고링크](http://raytracerchallenge.com/bonus/texture-mapping.html)
