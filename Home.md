@@ -1,5 +1,5 @@
 # MiniRT [![hyojekim's 42 miniRT Score](https://badge42.vercel.app/api/v2/cl1n1ybsw001109l6fk2fvdwp/project/2525342)](https://github.com/JaeSeoKim/badge42)
-> 라이트 모드에서 보시는 것을 권장합니다!
+> 라이트 모드에서 보는 것을 권장합니다!
 
 ### 🎨 [Examples](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Examples)
 ![image](https://user-images.githubusercontent.com/76509884/163762982-80f6b0c3-daf1-4bed-b55c-eeb12f304699.png)
