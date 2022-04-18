@@ -36,11 +36,3 @@ bm [texture file] [bumpmap file]
 [object spec]
 [kd] [ks] [ksn]
 ```
-
-이전 Bonus_object parse
-```
-sp	... [RGB]	[object spec]	[texture info]
-pl	... [RGB]	[object spec]	[texture info]
-cy	... [RGB] 	[object spec]	[texture info]
-co	... [RGB] 	[object spec]	[texture info]
-```
