@@ -31,4 +31,6 @@
 
 🔗 [Ray Tracing in One Weekend](https://raytracing.github.io/books/RayTracingInOneWeekend.html)
 
-🔗 [Checkerboard mapping](http://raytracerchallenge.com/bonus/texture-mapping.html)
+🔗 [Texture mapping](http://raytracerchallenge.com/bonus/texture-mapping.html)
+
+🔗 [Normal mapping](http://www.opengl-tutorial.org/intermediate-tutorials/tutorial-13-normal-mapping/)
