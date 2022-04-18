@@ -6,8 +6,8 @@
 A							[0-1]				[0-255],[0-255],[0-255]	(o)
 C  [none],[none],[none]		[-1~1],[-1~1],[-1~1]				[0-180)				(o)
 L  [none],[none],[none]					[0-1]				[0-255],[0-255],[0-255]	(o)
-sp [none],[none],[none]						[none]			[0-255],[0-255],[0-255]	(o)
-cy [none],[none],[none]		[-1~1],[-1~1],[-1~1]		[none]	[none]		[0-255],[0-255],[0-255]	(o)
+sp [none],[none],[none]						[0-]			[0-255],[0-255],[0-255]	(o)
+cy [none],[none],[none]		[-1~1],[-1~1],[-1~1]		[0-]	[0-]		[0-255],[0-255],[0-255]	(o)
 pl [none],[none],[none]		[-1~1],[-1~1],[-1~1]					[0-255],[0-255],[0-255]	(o)
 # 이외는 x
 ```
@@ -19,9 +19,9 @@ pl [none],[none],[none]		[-1~1],[-1~1],[-1~1]					[0-255],[0-255],[0-255]	(o)
 A							[0-1]						[0-255],[0-255],[0-255]				(o)
 C  [none],[none],[none]		[-1~1],[-1~1],[-1~1]				[0-180)									(o)
 L  [none],[none],[none]					[0-1]						[0-255],[0-255],[0-255]				(o)
-sp [none],[none],[none]						[none]			[rgb,ck,bm]	[texture info]		[0-1]	[0-1]	[none]	(o)
-cy [none],[none],[none]		[-1~1],[-1~1],[-1~1]		[none]	[none]		[rgb,ck,bm]	[texture info]		[0-1]	[0-1]	[none]	(o)
-pl [none],[none],[none]		[-1~1],[-1~1],[-1~1]					[rgb,ck,bm]	[texture info]		[0-1]	[0-1]	[none]	(o)
+sp [none],[none],[none]						[0-]			[rgb,ck,bm]	[texture info]		[0-1]	[0-1]	[0-]	(o)
+cy [none],[none],[none]		[-1~1],[-1~1],[-1~1]		[0-]	[0-]		[rgb,ck,bm]	[texture info]		[0-1]	[0-1]	[0-]	(o)
+pl [none],[none],[none]		[-1~1],[-1~1],[-1~1]					[rgb,ck,bm]	[texture info]		[0-1]	[0-1]	[0-]	(o)
 # 이외는 x
 ```
 
