@@ -62,7 +62,7 @@ sp 0,-100.5,-1		2..	204,204,0	(x)
 ```shell
 #  [x,y,z point]		[normalized vector]	[ratio]	[d]	[h]	[FOV]	[RGB]
 A							[0-1]				[0-255],[0-255],[0-255]	(o)
-C  [none],[none],[none]		[-1~1],[-1~1],[-1~1]				[0-180]				(o)
+C  [none],[none],[none]		[-1~1],[-1~1],[-1~1]				[0-180)				(o)
 L  [none],[none],[none]					[0-1]				[0-255],[0-255],[0-255]	(o)
 sp [none],[none],[none]						[none]			[0-255],[0-255],[0-255]	(o)
 cy [none],[none],[none]		[-1~1],[-1~1],[-1~1]		[none]	[none]		[0-255],[0-255],[0-255]	(o)
