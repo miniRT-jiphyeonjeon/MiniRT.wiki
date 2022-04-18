@@ -2,7 +2,7 @@
 > 라이트 모드에서 보는 것을 권장합니다!
 
 ### 🎨 Examples
-- [Parser](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Example-parser)
+- [Parser](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Example-parse-&&-parse_bonus)
 - [Objects](https://github.com/miniRT-jiphyeonjeon/MiniRT/wiki/Example-objects)
 
 ![image](https://user-images.githubusercontent.com/76509884/163762982-80f6b0c3-daf1-4bed-b55c-eeb12f304699.png)
