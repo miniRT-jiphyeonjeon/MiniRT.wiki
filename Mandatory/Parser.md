@@ -1,11 +1,7 @@
 ## mandatory 기준 Parse 설명
 
-<img width="600" alt="001" src="https://user-images.githubusercontent.com/63245869/160775726-f6a211a8-a49e-4c14-9b33-82b9e904f7b8.png">
-<br>[구조체]
-
-## 파싱 흐름
 ### 1. 인자값 및 open 체크<br>
-* 인자값 - 확장자명 .rt 체크
+* 인자값 - 확장자명 .rt 체크<br>
 ```shell
 ./minirt cjang.rt		(o)
 
@@ -20,8 +16,8 @@
 ./minirt cjam.rt		(x)
 ```
 ### 2. gnl과 split을 이용하여 문자열로 파싱<br>
-* gnl - open한 결과값인 fd값을 이용하여 get_next_line으로 한 줄씩 읽음
-* split - 개행문자를 제외한 white space를 기준으로 split
+* gnl - open한 결과값인 fd값을 이용하여 get_next_line으로 read를 이용하여 한 줄씩 읽음<br>
+* split - 개행문자를 제외한 white space를 기준으로 split한다.
 
 ### 3. 문자열에서 도형의 타입, 들어와야 할 정보 개수 체크<br>
 * 도형 타입 - split한 문자열의 맨 앞의 값이 해당하는 도형의 문자열인지 아닌지 체크
@@ -47,7 +43,7 @@ pl 1 , 2 , 3	0,0,1		30,127,30	(x)
 ```
 
 ### 4. vector값 쉼표 기준 파싱, char * 형에서 double형으로 변경.<br>
-* vector(x,y,z)값 - 쉼표를 기준으로 파싱. 이 때, split이 아니라 strsep을 이용하여 쉼표를 구분한다.
+* vector(x,y,z)값 - 쉼표를 기준으로 파싱. 이 때, split이 아니라 [strsep](https://www.it-note.kr/87)을 이용하여 쉼표를 구분한다.
 ```shell
 pl 0,0,-5	0,0,1		30,127,30	(o)
 
@@ -61,6 +57,7 @@ sp 0,-100.5,-1		2..	204,204,0	(x)
 ```
 ### 5. double형으로 변경하면서 값 범위 체크<br>
 * 값 범위 - 과제에 나와있는 기준값 이내인지 체크
+다만, FOV에서는 180 미만으로 처리하였다. 180도가 될 경우 화면의 영역과 화각이 서로 평행하기 때문에 이론상 그려지지 않기 때문이다.
 ```shell
 #  [x,y,z point]		[normalized vector]	[ratio]	[d]	[h]	[FOV]	[RGB]
 A							[0-1]				[0-255],[0-255],[0-255]	(o)
@@ -78,3 +75,10 @@ pl [none],[none],[none]		[-1~1],[-1~1],[-1~1]					[0-255],[0-255],[0-255]	(o)
 [d]	d * 2
 [RGB]	[0-255],[0-255],[0-255] -> [0-1],[0-1],[0-1]
 ```
+
+### 폴더를 실행하려고 할 경우
+open에선 실행이 되지만, get_next_line 내부의 read함수에서 읽지 못한다. 이 부분에서 예외처리를 하여 잘못 읽었음을 에러로 출력한다.<br>
+
+* 구조체
+<img width="600" alt="001" src="https://user-images.githubusercontent.com/63245869/160775726-f6a211a8-a49e-4c14-9b33-82b9e904f7b8.png">
+<br>
