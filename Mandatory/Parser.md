@@ -78,7 +78,3 @@ pl [none],[none],[none]		[-1~1],[-1~1],[-1~1]					[0-255],[0-255],[0-255]	(o)
 
 ### 폴더를 실행하려고 할 경우
 open에선 실행이 되지만, get_next_line 내부의 read함수에서 읽지 못한다. 이 부분에서 예외처리를 하여 잘못 읽었음을 에러로 출력한다.<br>
-
-* 구조체
-<img width="600" alt="001" src="https://user-images.githubusercontent.com/63245869/160775726-f6a211a8-a49e-4c14-9b33-82b9e904f7b8.png">
-<br>
