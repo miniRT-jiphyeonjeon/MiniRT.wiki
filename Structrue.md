@@ -1,4 +1,4 @@
-## miniRT 구조체 관계도
+## miniRT mandatory 구조체 관계도
 ### 주요 구조체
 * **t_mlx**<br>
 mlx 정보 저장<br>
