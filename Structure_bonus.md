@@ -7,4 +7,5 @@ checkerboard와 bumpmap의 정보를 담기 위한 구조체 추가
 * t_obj_list의 **t_color3** -> **t_color_info**로 수정<br>
 기존의 RGB 정보만 담는 것에서 확장하여 checkerboard와 bumpmap의 정보까지 담기 위해 t_color_info로 수정.
 
-![minirt 관계도_bonus](https://user-images.githubusercontent.com/63245869/163744024-81e4ce0b-d173-45c6-accd-3cc80dfc13ec.png)
+![minirt 관계도_bonus](https://user-images.githubusercontent.com/63245869/164882731-6681164a-24fe-4fdd-a530-c4c9c4ab3269.png)
+
